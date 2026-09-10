@@ -2,7 +2,7 @@
 
 **`Quality Assurance Tester`**
 
-Me chamo Solimar Rodrigues, tenho 35, sou brasileira e moro em Portugal desde 2023. O ano em que concluí meu bacharelado em Engenharia de Produção. Atualmente estou me formando como QA Tester pela formadora Rumos. E me preparando para o exame de certificação ISTQB Certified Tester Foundation.
+Me chamo Solimar Rodrigues, tenho 35, sou brasileira e moro em Portugal desde 2023. O ano em que concluí meu bacharelado em Engenharia de Produção. Atualmente em transição para carreira de QA Tester. E me preparando para o exame de certificação ISTQB Certified Tester Foundation.
 
 <p align="left">
     <a href="https://www.youtube.com/@larissakich?sub_confirmation=1">
