@@ -7,20 +7,20 @@ Me chamo Solimar Rodrigues, tenho 35, sou brasileira e moro em Portugal desde 20
 
 ### Links:
 
-* [LinkedIn](https://www.linkedin.com/in/solimar-rodrigues-6a5984105/)
+* [LinkedIn]([https://www.linkedin.com/in/solimar-rodrigues-6a5984105/](https://pt.linkedin.com/in/sol-rodrigues))
 * [Medium](https://www.medium.com) -criar-
 * [Medium](https://medium.com/@sol.brodrigues)
 
 
 <p align="left">
-    <a href="https://www.youtube.com/@larissakich?sub_confirmation=1">
+    <a href="https://pt.linkedin.com/in/sol-rodrigues">
         <img 
-            alt="youtube subscribers" 
-            title="Inscreva-se no meu canal" 
+            alt="Linkedin" 
+            title="Visite meu Linkedin" 
             src="https://custom-icon-badges.demolab.com/youtube/channel/subscribers/UCo-gJ8RnTn5akHqHvO55DVA?color=%23E05D44&label=Inscreva-se&logo=video&logoColor=white&style=for-the-badge&labelColor=CE4630"
         />
     </a>
-    <a href="https://www.youtube.com/@larissakich">
+    <a href="https://pt.linkedin.com/in/sol-rodrigues">
         <img 
             alt="youtube views" 
             title="Vizualizações no YouTube" 
