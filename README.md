@@ -4,6 +4,14 @@
 
 Me chamo Solimar Rodrigues, tenho 35, sou brasileira e moro em Portugal desde 2023. O ano em que concluí meu bacharelado em Engenharia de Produção. Atualmente em transição para carreira de QA Tester. E me preparando para o exame de certificação ISTQB Certified Tester Foundation.
 
+
+### Links:
+
+* [LinkedIn](https://www.linkedin.com/in/solimar-rodrigues-6a5984105/)
+* [Medium](https://www.medium.com) -criar-
+* [Medium](https://medium.com/@sol.brodrigues)
+
+
 <p align="left">
     <a href="https://www.youtube.com/@larissakich?sub_confirmation=1">
         <img 
